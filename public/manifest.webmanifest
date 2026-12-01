@@ -1,0 +1,10 @@
+{
+  "name": "Nova",
+  "short_name": "Nova",
+  "description": "A private AI assistant that runs on your own computer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#f6f5f1",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
